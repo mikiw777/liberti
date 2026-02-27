@@ -1,0 +1,75 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+    padding-bottom: 80px; /* Spazio per il tasto + */
+}
+header {
+    background-color: #4CAF50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+#lista-materie {
+    padding: 15px;
+}
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    margin-bottom: 15px;
+}
+.card.promosso { background-color: #e8f5e9; border-left: 5px solid #4CAF50; }
+.card.bocciato { background-color: #ffebee; border-left: 5px solid #f44336; }
+
+/* --- NUOVO: Allineamento per titolo e tasto X --- */
+.intestazione-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+.intestazione-card h3 { 
+    margin: 0 0 10px 0; 
+}
+.btn-elimina {
+    background: none;
+    border: none;
+    font-size: 20px;
+    color: #ccc;
+    cursor: pointer;
+    padding: 0 5px;
+}
+.btn-elimina:hover {
+    color: #f44336;
+}
+/* ------------------------------------------------ */
+
+.bottoni-card { display: flex; gap: 10px; margin-top: 15px; }
+.bottoni-card button {
+    flex: 1; padding: 10px; border: none; border-radius: 5px; color: white; cursor: pointer;
+}
+.btn-promosso { background-color: #4CAF50; }
+.btn-bocciato { background-color: #f44336; }
+
+/* Tasto Fluttuante + */
+#btn-aggiungi {
+    position: fixed; bottom: 20px; right: 20px;
+    width: 60px; height: 60px; border-radius: 50%;
+    background-color: #2196F3; color: white;
+    font-size: 30px; border: none; box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+/* Modale (Finestre a comparsa) */
+.modale {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0,0,0,0.5); display: flex;
+    align-items: center; justify-content: center;
+}
+.nascosto { display: none !important; }
+.modale-contenuto {
+    background: white; padding: 20px; border-radius: 10px; width: 80%;
+    display: flex; flex-direction: column; gap: 10px;
+}
+.modale-contenuto input, .modale-contenuto button { padding: 10px; }
